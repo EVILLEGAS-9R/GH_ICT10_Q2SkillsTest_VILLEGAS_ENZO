@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills test</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+     
+</head>
+<body>
+    
+<h1>School Clubs</h1>
+
+<select id="club_select">
+    <option value="Basketball">Basketball</option>
+    <option value="Volleyball">Volleyball</option>
+    <option value="Dance">Dance</option>
+    <option value="Arts">Arts</option>
+    <option value="Glee Club">Glee Club</option>
+</select>
+
+<br><br>
+
+<button py-click="show_club">Show Club Info</button>
+
+    <div id="output"></div>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
